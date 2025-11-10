@@ -1,0 +1,22 @@
+# Carpetas generadas por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Archivos de soluciones y proyectos
+/*.csproj
+/*.unityproj
+/*.sln
+/*.suo
+/*.user
+/*.userprefs
+/*.assetlink.json
+/*.pdb
+/*.booproj
+
+# Archivos específicos del sistema operativo
+.DS_Store
+Thumbs.db
